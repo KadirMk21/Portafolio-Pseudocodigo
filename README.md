@@ -1,8 +1,8 @@
 ¡Hola! Bienvenidos a mi portafolio. En este espacio comparto mis ejercicios y algoritmos en pseudocódigo para documentar mi aprendizaje y el desarrollo de mi lógica de programación.
-Temas y algoritmos practicados
+Temas y algoritmos practicados.
  * Pseudocódigo
- * GitHub
- * LinkedIn
+ * Pseint
+
 # Ejercicio 1 
 **Explicacion:** Pide la edad y determina si es mayor de edad.
 
